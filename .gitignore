@@ -1,0 +1,37 @@
+# Data — never commit
+data/raw/          # downloaded NDC, NPPES, CMS files
+data/output/       # generated tables
+*.csv
+*.parquet
+*.txt
+*.db
+*.duckdb
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+profiles.yml       # dbt — contains Snowflake credentials
+*.pem
+*.key
+
+# dbt
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+
+# Airflow
+airflow/logs/
+airflow.db
+airflow.cfg
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
