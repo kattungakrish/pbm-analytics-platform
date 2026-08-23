@@ -1,0 +1,17 @@
+# config/generation.yml
+seed: 42
+
+volume:
+  n_members: 3000
+  claims_per_member_per_year: 17
+
+drug_universe:
+  mode: filtered          # filtered | full
+  filtered:
+    epc_patterns:
+      - "HMG-CoA Reductase Inhibitor"
+      - "Angiotensin Converting Enzyme Inhibitor"
+      # ...
+    max_ndcs_per_class: 25
+  weighting:
+    mode: class_weighted  # uniform | class_weighted | empirical
